@@ -1,0 +1,38 @@
+{
+  "name": "pi-cron-tasks",
+  "version": "0.1.0",
+  "description": "Pi extension for running scheduled tasks in isolated contexts and displaying results in the active Pi TUI.",
+  "license": "MIT",
+  "type": "module",
+  "keywords": ["pi-package", "pi-extension", "cron", "scheduler"],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/0bc68ebc-772b-4377-b242-88db03e11a58/pi-cron-tasks.git"
+  },
+  "homepage": "https://github.com/0bc68ebc-772b-4377-b242-88db03e11a58/pi-cron-tasks#readme",
+  "bugs": {
+    "url": "https://github.com/0bc68ebc-772b-4377-b242-88db03e11a58/pi-cron-tasks/issues"
+  },
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "files": [
+    "extensions/",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "pi": {
+    "extensions": ["./extensions/pi-cron-tasks/index.ts"]
+  },
+  "scripts": {
+    "test": "node --test test/*.test.ts"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-agent-core": "*",
+    "@earendil-works/pi-ai": "*",
+    "@earendil-works/pi-coding-agent": "*",
+    "@earendil-works/pi-tui": "*",
+    "typebox": "*"
+  }
+}
